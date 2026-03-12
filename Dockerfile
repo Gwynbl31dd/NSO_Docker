@@ -1,7 +1,12 @@
 # NSO Dockerized
 FROM bitnami/minideb
-# Modify this based on the NSO version of your binary installer
-ARG NSO_VERSION=4.7.4.3
+# Set this explicitly at build time, for example: 6.4.11
+ARG NSO_VERSION
+
+RUN test -n "$NSO_VERSION" || \
+    (echo "NSO_VERSION build arg is required, for example:" >&2 && \
+     echo "--build-arg NSO_VERSION=6.4.11" >&2 && \
+     exit 1)
 
 COPY nso-${NSO_VERSION}.linux.x86_64.installer.bin /tmp/nso
 

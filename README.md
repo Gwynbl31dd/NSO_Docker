@@ -23,7 +23,7 @@ INSTALLATION
 
  * Add the NSO Binary
  
- * run docker build i.e: ``docker image build --build-arg NSO_VERSION=4.7.4.3 -t nsotest:latest .`` (With NSO_VERSION the version of your binary)
+ * run docker build i.e: ``docker image build --build-arg NSO_VERSION=6.4.11 -t nsotest:latest .`` (With NSO_VERSION the version of your binary)
  
 * default username/password: admin/cisco123
    
@@ -47,4 +47,5 @@ MAINTAINERS
 
 Current maintainer(s):
  * Anthony Paulin (Gwynbl31dd) - https://github.com/Gwynbl31dd
+ * Courtney Bradshaw (icekittycat) -https://github.com/icekittycat
 
