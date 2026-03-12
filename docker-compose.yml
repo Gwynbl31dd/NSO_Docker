@@ -7,7 +7,7 @@ services:
     build:
       context: .
       args:
-        NSO_VERSION: "6.1"
+        NSO_VERSION: "${NSO_VERSION:?Set NSO_VERSION, for example 6.4.11}"
     volumes:
     - "./packages:/var/opt/ncs/packages"
     ports:
